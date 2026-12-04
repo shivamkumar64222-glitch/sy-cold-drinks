@@ -5,6 +5,7 @@
   <a class="brand" href="./"><img class="brand-logo" src="sy-market-logo.svg" alt="SY Market logo" width="48" height="48"><span><b>SY Market</b><small>STORE ADMINISTRATION</small></span></a>
   <section class="admin-card" id="loginCard"><h1>Admin Login</h1><p>दुकान के Products और Stock को Manage करें।</p>
     <form id="loginForm"><label>Email<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="primary-btn full-btn">Login करें →</button><p class="form-message" id="loginMessage"></p></form>
+    <details class="admin-reset"><summary>नया Admin Account बनाएँ</summary><p>यह विकल्प अधिकृत Admin Setup Token से ही काम करेगा। नया पासवर्ड कम-से-कम 12 अक्षरों का रखें।</p><form id="newAdminForm"><label>Admin Email<input name="email" type="email" value="shivamkumar64222@gmail.com" readonly required></label><label>Setup Token<input name="setup_token" type="password" required autocomplete="off"></label><label>नया Password<input name="password" type="password" minlength="12" required autocomplete="new-password"></label><button class="primary-btn full-btn" type="submit">नया Admin बनाएँ</button><p class="form-message" id="newAdminMessage"></p></form></details>
   </section>
   <section id="dashboard" class="hidden">
     <div class="admin-top"><div><span class="eyebrow">CONTROL CENTER</span><h1>Store Dashboard</h1></div><button class="outline-btn" id="logoutBtn">Logout</button></div>
